@@ -12,7 +12,7 @@
     <a href="https://f-droid.org/packages/com.prayer_times/"><img src="https://img.shields.io/f-droid/v/com.prayer_times?label=F-Droid&amp;color=0E4D41&amp;style=flat" alt="F-Droid version"></a>
   </p>
 
-  Prayer times matching the published timetables of national Islamic authorities worldwide to the printed minute; the Madinah and IndoPak muṣḥafs in four riwāyāt with tajweed colours, 59 reciters, continuous Tilāwah, on-device voice-following recitation and Hifz revision; sound hadith with explanations and an offline book library; duas, tasbih, and a fasting and prayer journal with sealed folder sync across your own devices. **No ads · No analytics · No tracking · Free and open source (AGPL-3.0).**
+  Prayer times matching the published timetables of 24 authorities — including Diyanet, Saudi Arabia’s Umm al-Qura, Islamiska Förbundet (Sweden), the UK’s Wifaqul Ulama, Morocco’s Habous, Algeria’s ministry, Indonesia’s Kemenag, Egypt and Pakistan — to the printed minute; the Madinah and IndoPak muṣḥafs in four riwāyāt with tajweed colours, 59 reciters, continuous Tilāwah, on-device voice-following recitation and Hifz revision; sound hadith with explanations and an offline book library; duas, tasbih, and a fasting and prayer journal with sealed folder sync across your own devices. **No ads · No analytics · No tracking · Free and open source (AGPL-3.0).**
 
   **[Website](https://mihrab.elghamri.se/)** · **[Open Mihrab Web](https://mihrabhq.github.io/)** <sub>— the app in your browser, nothing to install</sub>
 
@@ -37,7 +37,7 @@
 
   <br><br>
 
-  <img src="https://raw.githubusercontent.com/MihrabHQ/Mihrab/main/branding/readme/panels-phone.jpg?v=2026-12-12" width="100%" alt="The eight store panels: For every prayer, and everything between — no ads, open source, no account, no tracking, works offline; to the printed minute, checked against published national timetables; the Madinah muṣḥaf in tajwīd colour; recite aloud and the page follows; Tilāwah, surah into surah; translation, tafsīr and tajwīd; sound hadith with explanations and offline books; and the adhan, full-screen alerts, widgets and the qibla">
+  <img src="https://raw.githubusercontent.com/MihrabHQ/Mihrab/main/branding/readme/panels-phone.jpg?v=2026-12-12" width="100%" alt="The eight store panels: For every prayer, and everything between — no ads, open source, no account, no tracking, works offline; to the printed minute, checked against published timetables; the Madinah muṣḥaf in tajwīd colour; recite aloud and the page follows; Tilāwah, surah into surah; translation, tafsīr and tajwīd; sound hadith with explanations and offline books; and the adhan, full-screen alerts, widgets and the qibla">
 
   <br><br>
 
@@ -51,7 +51,7 @@
 | | |
 |---|---|
 | [**Mihrab**](https://github.com/MihrabHQ/Mihrab) | The app — iOS, iPadOS, Android, macOS, Windows and Linux, built with React Native (Electron on Windows and Linux) |
-| [**mihrab-methods**](https://github.com/MihrabHQ/mihrab-methods) | Open prayer-time calculation library (TypeScript, Python, Swift, Kotlin, Dart + free HTTP API) matching the published timetables of national authorities to the printed minute — Diyanet worldwide, Saudi Arabia (Umm al-Qura), Sweden (Islamiska Förbundet), Norway (Islamsk Råd Norge), UK (Wifaqul Ulama), Morocco, Algeria, Tunisia, Egypt, Indonesia, Brunei, Maldives, UAE, Qatar, Kuwait, Jordan, Iran, Pakistan, Kazakhstan, Tatarstan, Russia's Central Muftiate, Albania, Bulgaria and Türkiye Takvimi |
+| [**mihrab-methods**](https://github.com/MihrabHQ/mihrab-methods) | Open prayer-time calculation library (TypeScript, Python, Swift, Kotlin, Dart + free HTTP API) matching the published timetables of 24 authorities to the printed minute — Diyanet worldwide, Saudi Arabia (Umm al-Qura), Sweden (Islamiska Förbundet), Norway (Islamsk Råd Norge), UK (Wifaqul Ulama), Morocco, Algeria, Tunisia, Egypt, Indonesia, Brunei, Maldives, UAE, Qatar, Kuwait, Jordan, Iran, Pakistan, Kazakhstan, Tatarstan, Russia's Central Muftiate, Albania, Bulgaria and Türkiye Takvimi |
 | [**MihrabHQ.github.io**](https://github.com/MihrabHQ/MihrabHQ.github.io) | Mihrab Web — the app in your browser at [mihrabhq.github.io](https://mihrabhq.github.io/), rebuilt from each release |
 | [**packages**](https://github.com/MihrabHQ/packages) | The signed apt, dnf, zypper and pacman repositories for Linux at [mihrabhq.github.io/packages](https://mihrabhq.github.io/packages/) |
 | [**homebrew-tap**](https://github.com/MihrabHQ/homebrew-tap) | The Homebrew cask for the Mac app |
