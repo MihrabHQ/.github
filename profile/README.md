@@ -63,5 +63,6 @@
 - Found a bug or translation issue? [Open an issue](https://github.com/MihrabHQ/Mihrab/issues/new/choose)
 - Rate Mihrab where you got it, and tell family and friends — the app does not take money, and this is how it reaches the next person
 - Website: [mihrab.elghamri.se](https://mihrab.elghamri.se/)
+- Instagram: [@mihrabhq](https://www.instagram.com/mihrabhq)
 
 <sub>Created and maintained by [@Hassan-PS](https://github.com/Hassan-PS).</sub>
