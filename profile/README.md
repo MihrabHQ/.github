@@ -51,6 +51,8 @@
 | | |
 |---|---|
 | [**Mihrab**](https://github.com/MihrabHQ/Mihrab) | The app — iOS, iPadOS, Android, macOS, Windows and Linux, built with React Native (Electron on Windows and Linux) |
+| [**mihrab-cli**](https://github.com/MihrabHQ/mihrab-cli) | Offline-first prayer times (Salah/Namaz), Qibla, Hijri & Ramadan CLI, status-bar widget (Waybar, Polybar, tmux, Starship), and self-hosted Docker / homelab server (Home Assistant MQTT & Add-on, Nextcloud CalDAV & Talk, iCalendar, RSS, Prometheus, Quran OpenSubsonic streaming) |
+| [**mihrab-nextcloud**](https://github.com/MihrabHQ/mihrab-nextcloud) | Prayer times on the Nextcloud dashboard and Quran recitations in Subsonic music players, powered by `mihrab-cli` |
 | [**mihrab-methods**](https://github.com/MihrabHQ/mihrab-methods) | Open prayer-time calculation library (TypeScript, Python, Swift, Kotlin, Dart + free HTTP API) matching the published timetables of 24 authorities to the printed minute — Diyanet worldwide, Saudi Arabia (Umm al-Qura), Sweden (Islamiska Förbundet), Norway (Islamsk Råd Norge), UK (Wifaqul Ulama), Morocco, Algeria, Tunisia, Egypt, Indonesia, Brunei, Maldives, UAE, Qatar, Kuwait, Jordan, Iran, Pakistan, Kazakhstan, Tatarstan, Russia's Central Muftiate, Albania, Bulgaria and Türkiye Takvimi |
 | [**MihrabHQ.github.io**](https://github.com/MihrabHQ/MihrabHQ.github.io) | Mihrab Web — the app in your browser at [mihrabhq.github.io](https://mihrabhq.github.io/), rebuilt from each release |
 | [**packages**](https://github.com/MihrabHQ/packages) | The signed apt, dnf, zypper and pacman repositories for Linux at [mihrabhq.github.io/packages](https://mihrabhq.github.io/packages/) |
